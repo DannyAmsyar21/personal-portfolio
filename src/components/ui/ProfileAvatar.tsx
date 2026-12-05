@@ -41,7 +41,7 @@ export const ProfileAvatar: React.FC<ProfileAvatarProps> = ({
 
   return (
     <img
-      src="/images/profile.jpg"
+      src={`${import.meta.env.BASE_URL}images/profile.jpg`}
       alt={alt}
       width={pixelDimension}
       height={pixelDimension}
