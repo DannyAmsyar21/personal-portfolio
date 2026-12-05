@@ -1,0 +1,61 @@
+.ui-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0.7rem 1.35rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-heading);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  border: 1.5px solid transparent;
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.ui-btn:active {
+  transform: translateY(1px);
+}
+
+.ui-btn--primary {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.ui-btn--primary:hover {
+  background-color: var(--color-primary-hover);
+  color: var(--color-on-primary);
+  box-shadow: var(--shadow-md);
+}
+
+.ui-btn--secondary {
+  background-color: var(--color-bg-surface);
+  color: var(--color-text-main);
+  border-color: var(--color-border-strong);
+}
+
+.ui-btn--secondary:hover {
+  background-color: var(--color-bg-tint);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.ui-btn--ghost {
+  background-color: transparent;
+  color: var(--color-primary);
+  padding-inline: 0.9rem;
+}
+
+.ui-btn--ghost:hover {
+  background-color: var(--color-bg-tint);
+  color: var(--color-primary-hover);
+}

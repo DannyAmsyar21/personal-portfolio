@@ -1,0 +1,107 @@
+.project-card {
+  padding: clamp(1.35rem, 2.5vw, 2rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.95fr);
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  align-items: start;
+}
+
+.project-card--reversed {
+  grid-template-columns: minmax(280px, 0.95fr) minmax(0, 1.15fr);
+}
+
+.project-card__content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.project-card__category {
+  font-family: var(--font-heading);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  letter-spacing: 0.03em;
+}
+
+.project-card__description {
+  margin: 0;
+  color: var(--color-text-secondary);
+  white-space: pre-line;
+}
+
+.project-card__subheading {
+  margin: 0 0 0.45rem;
+  font-family: var(--font-heading);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-secondary);
+}
+
+.project-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.project-card__focus-list {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.35rem 1rem;
+  color: var(--color-text-main);
+  font-size: 0.9375rem;
+}
+
+.project-card__tech-note {
+  margin: 0;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px dashed var(--color-border-strong);
+  background-color: var(--color-bg-subtle);
+  font-size: 0.875rem;
+  color: var(--color-text-secondary);
+}
+
+.project-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding-top: 0.35rem;
+}
+
+.project-card__drawer {
+  margin-top: 0.25rem;
+  padding: 1rem 1.1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-bg-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.project-card__highlights {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.project-card__highlight-item {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--color-text-secondary);
+}
+
+.project-card__highlight-item strong {
+  color: var(--color-text-main);
+}
+
+@media (max-width: 900px) {
+  .project-card,
+  .project-card--reversed {
+    grid-template-columns: 1fr;
+  }
+}
